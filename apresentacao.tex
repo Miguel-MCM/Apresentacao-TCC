@@ -140,6 +140,47 @@
 %% ============================================================ %%
 \section{Tecnologias Utilizadas}
 
+\subsection{Stack}
+\begin{frame}
+    \scriptsize
+    \setbeamerfont{block title}{size=\small}
+    \begin{columns}[T]
+        \column{.48\textwidth}
+            \begin{block}{Flutter~\cite{flutter}}
+                \begin{itemize}
+                    \item Plugins prontos para tudo que o sistema usa:
+                          câmera, ML Kit, TFLite e sherpa-onnx
+                    \item Quadros da câmera em tempo real, sem escrever
+                          código nativo
+                    \item Isolates: a síntese de voz roda sem travar a
+                          interface
+                    \item Hot reload e testes integrados aceleram os
+                          ajustes de interface e calibração
+                \end{itemize}
+            \end{block}
+        \column{.48\textwidth}
+            \begin{block}{Android}
+                \begin{itemize}
+                    \item Tablets comuns custam bem menos que os aparelhos
+                          dedicados
+                    \item Câmera frontal e tela grande, sem hardware extra
+                    \item O Face Mesh do ML Kit está disponível no Android
+                    \item Instalação direta do APK, sem depender de loja
+                \end{itemize}
+            \end{block}
+    \end{columns}
+    \vspace{2ex}
+    \begin{exampleblock}{Setup e ferramentas}
+        \begin{itemize}
+            \item IDE: VS Code, com as extensões de Dart e Flutter
+            \item Depuração no tablet por USB; \texttt{flutter test} para
+                  geometria, calibração e rotação
+            \item Treino do detector de pupila à parte, em Python com
+                  PyTorch e Ultralytics
+        \end{itemize}
+    \end{exampleblock}
+\end{frame}
+
 \subsection{Eye-tracking}
 \subsubsection{Abordagem}
 \begin{frame}
@@ -509,47 +550,6 @@
 
 %% ============================================================ %%
 \section{Desenvolvimento e Arquitetura}
-
-\subsection{Stack}
-\begin{frame}
-    \scriptsize
-    \setbeamerfont{block title}{size=\small}
-    \begin{columns}[T]
-        \column{.48\textwidth}
-            \begin{block}{Flutter~\cite{flutter}}
-                \begin{itemize}
-                    \item Plugins prontos para tudo que o sistema usa:
-                          câmera, ML Kit, TFLite e sherpa-onnx
-                    \item Quadros da câmera em tempo real, sem escrever
-                          código nativo
-                    \item Isolates: a síntese de voz roda sem travar a
-                          interface
-                    \item Hot reload e testes integrados aceleram os
-                          ajustes de interface e calibração
-                \end{itemize}
-            \end{block}
-        \column{.48\textwidth}
-            \begin{block}{Android}
-                \begin{itemize}
-                    \item Tablets comuns custam bem menos que os aparelhos
-                          dedicados
-                    \item Câmera frontal e tela grande, sem hardware extra
-                    \item O Face Mesh do ML Kit está disponível no Android
-                    \item Instalação direta do APK, sem depender de loja
-                \end{itemize}
-            \end{block}
-    \end{columns}
-    \vspace{2ex}
-    \begin{exampleblock}{Setup e ferramentas}
-        \begin{itemize}
-            \item IDE: VS Code, com as extensões de Dart e Flutter
-            \item Depuração no tablet por USB; \texttt{flutter test} para
-                  geometria, calibração e rotação
-            \item Treino do detector de pupila à parte, em Python com
-                  PyTorch e Ultralytics
-        \end{itemize}
-    \end{exampleblock}
-\end{frame}
 
 \subsection{Módulos}
 \begin{frame}

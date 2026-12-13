@@ -22,6 +22,10 @@
 
 ##  Parte 2: "Referência Teórico" ou Tecnologias Utilizadas ou Soluções
 
+### Stack
+- Flutter, Android
+	- Passar rapidamente pelo setup e IDE
+
 ### Eye-tracking
 - Abordagem:
 	- Como Implementamos
@@ -40,10 +44,6 @@
 - Kokoro e sherppa
 
 ## Parte 3: Desenvolvimento e Arquitetura
-
-### Stack
-- Flutter, Android
-	- Passar rapidamente pelo setup e IDE
 
 ### Screens (Telas)
 
